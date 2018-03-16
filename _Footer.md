@@ -1,1 +1,1 @@
-![](https://stephenstewart-ca.github.io/images/1500x1500.jpg)
+https://stephenstewart-ca.github.io/images/1500x1500.jpg
