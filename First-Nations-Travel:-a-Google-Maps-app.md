@@ -1,0 +1,3 @@
+Welcome to the firstnationstravel.github.io wiki!
+
+The current prototype (firstnationstravel.github.io/First-Nations-Travel.html) adds 3,100 First Nations places to Google Maps and a Google Fusion Table (still under development) linked to the map will provide details about these places and provide a mechanism to add more places to the web app. Android and iOS versions will follow. Current capabilities include selection of travel mode to map a route between your point of departure and your destination.
